@@ -6,8 +6,12 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+![Demo image](https://github.com/anirudhms78/tech_writer/blob/main/img1.jpg)
+
 ## Heading 2
 
 ### Heading 3
 
 Welcome to the tech_writer wiki!
+
+[msanirudh78@gmail.com](mailto:msanirudh78@gmail.com)
